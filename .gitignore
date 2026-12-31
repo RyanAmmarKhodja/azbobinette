@@ -1,0 +1,45 @@
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+secrets.json
+
+# Private files: never commit client or company documents
+/private/
+*.xls
+*.xlsx
+*.doc
+*.docx
+*.mp4
+*.mov
+*.bak
+*.dump
+
+# Logs
+*.log
+
+# Node
+node_modules/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Laravel
+/backend/vendor/
+/backend/public/storage
+/backend/public/hot
+/backend/storage/*.key
+.phpunit.result.cache
